@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local environments and IDE settings
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Raw microscopy data and derived tables
+*.nd2
+*.xls
+*.xlsx
+*.csv
+outputs/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
